@@ -20,4 +20,4 @@ def test_predictions():
     model.fit(X, y)
     predictions = model.predict(X)
     expected_predictions = np.array([2, 4, 6, 8])
-    assert round(predictions[0], 2) == 10.0
+    assert round(predictions[0], 2) == 2.0
