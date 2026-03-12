@@ -24,3 +24,6 @@ jobs:
 
       - name: Deploy Container
         run: docker run ml-docker_lr
+
+      - name: Deploy Application
+        run: docker run ml-docker_lr
